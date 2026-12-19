@@ -3,11 +3,11 @@ import { site, waDefault } from "@/lib/site";
 import { getDictionary } from "@/lib/i18n";
 import { Icon } from "./Icon";
 
-const capabilityIcons = ["wrench", "crimp", "custom", "truck"] as const;
+const capabilityIcons = ["truck", "crimp", "wrench", "custom"] as const;
 
 /**
- * Hero — 第一屏必须立刻告诉客户 Terra 是谁、做什么、能拿到什么
- * 白底 + 右侧液压软管产品图（hero-bg.jpg），文案放左侧空白区
+ * Hero — 第一屏突出「上门移动软管压接 / Onsite Mobile Hose Crimping」
+ * 左侧文案 + 右侧现场压接服务照片（onsite-crimping.jpg）
  */
 export function Hero({ locale = "en" }: { locale?: string }) {
   const t = getDictionary(locale);
@@ -19,22 +19,12 @@ export function Hero({ locale = "en" }: { locale?: string }) {
 
   return (
     <section className="relative overflow-hidden bg-white text-primary">
-      {/* 背景：白底 + 右侧软管产品图 */}
-      <div
-        className="absolute inset-0 bg-cover bg-right"
-        style={{ backgroundImage: "url('/images/hero-bg.jpg')" }}
-      />
-      {/* 左侧白色渐变遮罩：保证文案区纯白、深色文字清晰，右侧软管露出 */}
-      <div
-        className="absolute inset-0"
-        style={{
-          background:
-            "linear-gradient(90deg, rgba(255,255,255,1) 0%, rgba(255,255,255,0.98) 34%, rgba(255,255,255,0.62) 55%, rgba(255,255,255,0) 70%)",
-        }}
-      />
+      {/* 顶部橙色细条装饰 */}
+      <div className="h-1.5 w-full bg-accent" />
 
-      <div className="container-x relative py-16 md:py-24">
-        <div className="max-w-xl">
+      <div className="container-x grid items-center gap-10 py-14 md:py-20 lg:grid-cols-2">
+        {/* 左侧文案 */}
+        <div>
           <span className="tag-chip mb-5">{t.hero.tagline}</span>
 
           <h1 className="font-display text-4xl md:text-6xl font-bold leading-[1.05] tracking-wide">
@@ -45,11 +35,6 @@ export function Hero({ locale = "en" }: { locale?: string }) {
 
           <p className="mt-5 max-w-xl text-lg text-steel-light leading-relaxed">
             {t.hero.desc}
-          </p>
-          <p className="mt-3 max-w-xl text-base text-accent font-medium">
-            {locale === "zh" ? "🚐 也提供移动上门换管服务——我们到你现场更换软管。" :
-             locale === "ms" ? "🚐 Perkhidmatan penggantian hos mudah alih — kami datang ke tapak anda." :
-             "🚐 Also offering mobile hose replacement — we come to your site."}
           </p>
 
           <div className="mt-8 flex flex-col sm:flex-row gap-4">
@@ -69,6 +54,22 @@ export function Hero({ locale = "en" }: { locale?: string }) {
               <Icon name="whatsapp" className="w-5 h-5" />
               {t.hero.cta2}
             </a>
+          </div>
+        </div>
+
+        {/* 右侧主视觉：现场移动软管压接照片 */}
+        <div className="relative">
+          <div className="overflow-hidden rounded-2xl shadow-xl ring-1 ring-primary/10">
+            <img
+              src="/images/onsite-crimping.jpg"
+              alt="Onsite mobile hose crimping service — Terra Hose"
+              className="w-full h-auto object-cover"
+            />
+          </div>
+          {/* 角标：上门服务 */}
+          <div className="absolute -bottom-4 left-6 flex items-center gap-2 rounded-lg bg-accent px-5 py-3 text-white shadow-lg">
+            <Icon name="truck" className="w-5 h-5" />
+            <span className="font-semibold">{t.hero.capabilities[0]}</span>
           </div>
         </div>
       </div>

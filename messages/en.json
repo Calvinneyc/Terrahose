@@ -10,12 +10,17 @@
   },
   "hero": {
     "tagline": "Hydraulic Hose Assembly & Hydraulic Fittings",
-    "title1": "Hydraulic Hose Assembly",
-    "title2": "& Hydraulic Fittings",
-    "desc": "Professional hydraulic hose assembly for mobile and industrial applications. Custom length, custom fittings, precision crimping — engineered in Johor, Malaysia.",
+    "title1": "Onsite Mobile",
+    "title2": "Hose Crimping",
+    "desc": "We come to your site — mobile hose crimping for construction, plantation, marine & industrial equipment. Custom lengths, custom fittings, precision crimping, engineered in Johor, Malaysia.",
     "cta1": "Request a Quote",
     "cta2": "WhatsApp Us",
-    "capabilities": ["Hydraulic Hose", "Fittings", "Hose Assembly", "Engineering Service"]
+    "capabilities": [
+      "Onsite Service",
+      "Hose Crimping",
+      "Custom Assembly",
+      "Fast Turnaround"
+    ]
   },
   "photoQuote": {
     "tag": "Photo Quote",
@@ -141,11 +146,26 @@
     "title": "We Know Hydraulics",
     "desc": "Free technical guides to help you identify the right hose and fitting.",
     "items": [
-      { "title": "Hydraulic Hose Size Guide", "desc": "Dash size, ID/OD, R1AT/R2AT/4SP/4SH, pressure & bend radius." },
-      { "title": "BSP vs JIS Thread Identification", "desc": "Identify BSPP, BSPT, JIS metric, and flare fittings." },
-      { "title": "ORFS Fittings Guide", "desc": "O-Ring Face Seal: male, female, O-ring types." },
-      { "title": "SAE Flange Code 61 vs Code 62", "desc": "3000 PSI vs 6000 PSI, flange sizes & configurations." },
-      { "title": "Crimping Guide", "desc": "Crimp diameter, tolerance, COL, skiving & QC." }
+      {
+        "title": "Hydraulic Hose Size Guide",
+        "desc": "Dash size, ID/OD, R1AT/R2AT/4SP/4SH, pressure & bend radius."
+      },
+      {
+        "title": "BSP vs JIS Thread Identification",
+        "desc": "Identify BSPP, BSPT, JIS metric, and flare fittings."
+      },
+      {
+        "title": "ORFS Fittings Guide",
+        "desc": "O-Ring Face Seal: male, female, O-ring types."
+      },
+      {
+        "title": "SAE Flange Code 61 vs Code 62",
+        "desc": "3000 PSI vs 6000 PSI, flange sizes & configurations."
+      },
+      {
+        "title": "Crimping Guide",
+        "desc": "Crimp diameter, tolerance, COL, skiving & QC."
+      }
     ]
   },
   "gallery": {

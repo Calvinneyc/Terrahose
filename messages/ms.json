@@ -10,12 +10,17 @@
   },
   "hero": {
     "tagline": "Pemasangan Hos Hidraulik & Kelengkapan Hidraulik",
-    "title1": "Pemasangan Hos Hidraulik",
-    "title2": "& Kelengkapan Hidraulik",
-    "desc": "Pemasangan hos hidraulik profesional untuk aplikasi mudah alih dan industri. Panjang tersuai, kelengkapan tersuai, pengelim ketepatan — direka di Johor, Malaysia.",
+    "title1": "Pengelim Hos",
+    "title2": "Mudah Alih Di Tapak",
+    "desc": "Kami datang ke tapak anda — pengelim hos mudah alih untuk peralatan pembinaan, ladang, marin & industri. Panjang tersuai, kelengkapan tersuai, pengelim ketepatan, direka di Johor, Malaysia.",
     "cta1": "Minta Sebut Harga",
     "cta2": "WhatsApp Kami",
-    "capabilities": ["Hos Hidraulik", "Kelengkapan", "Pemasangan Hos", "Perkhidmatan Kejuruteraan"]
+    "capabilities": [
+      "Servis Di Tapak",
+      "Pengelim Hos",
+      "Pemasangan Tersuai",
+      "Pusingan Pantas"
+    ]
   },
   "photoQuote": {
     "tag": "Sebut Harga Foto",
@@ -25,9 +30,18 @@
     "cta1": "Hantar Foto di WhatsApp",
     "cta2": "Minta Sebut Harga",
     "steps": [
-      { "t": "Ambil gambar", "d": "Ambil gambar hos atau kelengkapan anda dengan jelas." },
-      { "t": "Hantar kepada kami", "d": "Hantar di WhatsApp — semudah itu." },
-      { "t": "Dapat sebut harga", "d": "Kami kenal pasti spesifikasi dan beri harga dengan pantas." }
+      {
+        "t": "Ambil gambar",
+        "d": "Ambil gambar hos atau kelengkapan anda dengan jelas."
+      },
+      {
+        "t": "Hantar kepada kami",
+        "d": "Hantar di WhatsApp — semudah itu."
+      },
+      {
+        "t": "Dapat sebut harga",
+        "d": "Kami kenal pasti spesifikasi dan beri harga dengan pantas."
+      }
     ]
   },
   "services": {
@@ -141,11 +155,26 @@
     "title": "Kami Mahir Hidraulik",
     "desc": "Panduan teknikal percuma untuk membantu anda kenal pasti hos dan kelengkapan yang betul.",
     "items": [
-      { "title": "Panduan Saiz Hos Hidraulik", "desc": "Saiz dash, ID/OD, R1AT/R2AT/4SP/4SH, tekanan & jejari lentur." },
-      { "title": "Pengenalpastian Benang BSP vs JIS", "desc": "Kenal pasti kelengkapan BSPP, BSPT, JIS metrik dan suar." },
-      { "title": "Panduan Kelengkapan ORFS", "desc": "Pengedap Muka Cincin-O: jenis lelaki, perempuan, cincin-O." },
-      { "title": "Bebibir SAE Code 61 vs 62", "desc": "3000 PSI vs 6000 PSI, saiz & konfigurasi bebibir." },
-      { "title": "Panduan Pengelim", "desc": "Diameter pengelim, toleransi, COL, skiving & QC." }
+      {
+        "title": "Panduan Saiz Hos Hidraulik",
+        "desc": "Saiz dash, ID/OD, R1AT/R2AT/4SP/4SH, tekanan & jejari lentur."
+      },
+      {
+        "title": "Pengenalpastian Benang BSP vs JIS",
+        "desc": "Kenal pasti kelengkapan BSPP, BSPT, JIS metrik dan suar."
+      },
+      {
+        "title": "Panduan Kelengkapan ORFS",
+        "desc": "Pengedap Muka Cincin-O: jenis lelaki, perempuan, cincin-O."
+      },
+      {
+        "title": "Bebibir SAE Code 61 vs 62",
+        "desc": "3000 PSI vs 6000 PSI, saiz & konfigurasi bebibir."
+      },
+      {
+        "title": "Panduan Pengelim",
+        "desc": "Diameter pengelim, toleransi, COL, skiving & QC."
+      }
     ]
   },
   "gallery": {

@@ -9,10 +9,10 @@
     "whatsapp": "WhatsApp"
   },
   "hero": {
-    "tagline": "Hydraulic Hose Assembly & Hydraulic Fittings",
-    "title1": "Onsite Mobile",
-    "title2": "Hose Crimping",
-    "desc": "We come to your site — mobile hose crimping for construction, plantation, marine & industrial equipment. Custom lengths, custom fittings, precision crimping, engineered in Johor, Malaysia.",
+    "tagline": "Onsite Hydraulic Hose Service — We Come To You",
+    "title1": "Hydraulic Hose",
+    "title2": "Onsite Services",
+    "desc": "We come to your site — mobile hose crimping, assembly & replacement for construction, plantation, marine & industrial equipment. Custom lengths, custom fittings, precision crimping, engineered in Johor, Malaysia.",
     "cta1": "Request a Quote",
     "cta2": "WhatsApp Us",
     "capabilities": [
@@ -30,9 +30,18 @@
     "cta1": "Send Photo on WhatsApp",
     "cta2": "Request a Quote",
     "steps": [
-      { "t": "Snap a photo", "d": "Take a clear photo of your hose or fitting." },
-      { "t": "Send it to us", "d": "WhatsApp it to us — that's it." },
-      { "t": "Get your quote", "d": "We identify the spec and price it fast." }
+      {
+        "t": "Snap a photo",
+        "d": "Take a clear photo of your hose or fitting."
+      },
+      {
+        "t": "Send it to us",
+        "d": "WhatsApp it to us — that's it."
+      },
+      {
+        "t": "Get your quote",
+        "d": "We identify the spec and price it fast."
+      }
     ]
   },
   "services": {

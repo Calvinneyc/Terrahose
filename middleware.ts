@@ -31,5 +31,5 @@ export function middleware(request: NextRequest) {
 }
 
 export const config = {
-  matcher: ["/((?!api|_next|favicon.ico|logo.jpg|logo.svg|og-image.jpg|og-image.svg|robots.txt|sitemap.xml|images).*)"],
+  matcher: ["/((?!api|_next|favicon.ico|logo.jpg|logo.svg|og-image.jpg|og-image.svg|robots.txt|sitemap.xml|images|videos).*)"],
 };

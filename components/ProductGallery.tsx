@@ -10,6 +10,7 @@ export interface GalleryImage {
   src: string;
   alt: string;
   wa: string;
+  type?: "image" | "video";
 }
 
 /**
@@ -37,14 +38,31 @@ export function ProductGallery({
             className="group relative cursor-zoom-in overflow-hidden rounded-lg shadow-card"
             aria-label={`${t.gallery.title}: ${img.alt}`}
           >
-            <div className="relative aspect-[3/4]">
-              <Image
-                src={img.src}
-                alt={img.alt}
-                fill
-                sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 25vw"
-                className="object-cover group-hover:scale-105 transition-transform duration-300"
-              />
+            <div className={img.type === "video" ? "relative aspect-[9/16]" : "relative aspect-[3/4]"}>
+              {img.type === "video" ? (
+                <video
+                  src={img.src}
+                  muted
+                  autoPlay
+                  loop
+                  playsInline
+                  className="h-full w-full object-cover group-hover:scale-105 transition-transform duration-300"
+                />
+              ) : (
+                <Image
+                  src={img.src}
+                  alt={img.alt}
+                  fill
+                  sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 25vw"
+                  className="object-cover group-hover:scale-105 transition-transform duration-300"
+                />
+              )}
+              {img.type === "video" && (
+                <span className="absolute bottom-2 right-2 flex items-center gap-1 rounded-full bg-black/60 px-2 py-1 text-[10px] font-semibold text-white">
+                  <span className="inline-block h-0 w-0 border-y-[5px] border-l-[8px] border-y-transparent border-l-white" />
+                  Video
+                </span>
+              )}
             </div>
           </button>
         ))}
@@ -61,11 +79,21 @@ export function ProductGallery({
             className="relative flex max-h-full w-full max-w-3xl flex-col items-center"
             onClick={(e) => e.stopPropagation()}
           >
-            <img
-              src={open.src}
-              alt={open.alt}
-              className="max-h-[68vh] w-auto max-w-full rounded-lg shadow-2xl"
-            />
+            {open.type === "video" ? (
+              <video
+                src={open.src}
+                controls
+                autoPlay
+                playsInline
+                className="max-h-[68vh] w-auto max-w-full rounded-lg shadow-2xl"
+              />
+            ) : (
+              <img
+                src={open.src}
+                alt={open.alt}
+                className="max-h-[68vh] w-auto max-w-full rounded-lg shadow-2xl"
+              />
+            )}
             <p className="mt-4 text-center text-sm text-white/75">{open.alt}</p>
             <a
               href={waLink(

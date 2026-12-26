@@ -300,6 +300,12 @@ export default async function Home({
           <ProductGallery
             locale={locale}
             images={[
+              {
+                src: "/videos/onsite-crimping.mp4",
+                alt: "Onsite mobile hose crimping — real workshop video, Johor, Malaysia",
+                wa: "onsite crimping video",
+                type: "video",
+              },
               ...Array.from({ length: 9 }, (_, i) => ({
                 src: `/images/product-${i + 1}.jpg`,
                 alt: productAlts[i],
